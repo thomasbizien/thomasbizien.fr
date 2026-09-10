@@ -3,6 +3,20 @@
 
 <head>
 
+  <!-- BALISE GOOGLE -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-2JK5BQPTSN"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+
+    function gtag() {
+      dataLayer.push(arguments);
+    }
+
+    gtag("js", new Date());
+    gtag("config", "G-2JK5BQPTSN");
+    gtag("config", "G-TPJ725FZP");
+  </script>
+
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
@@ -102,9 +116,14 @@
       {
         "@type": "MusicAlbum",
         "@id": "https://thomasbizien.fr/#emm",
-        "name": "Electronique mélancolique musique",
-        "alternateName": "EMM",
+        "name": "Électronique mélancolique musique",
+        "alternateName": [
+          "Electronique mélancolique musique",
+          "Electronic Melancholic Music",
+          "EMM"
+        ],
         "datePublished": "2026-10-22",
+        "inLanguage": "fr",
         "image": "https://thomasbizien.fr/assets/emm.jpg",
 
         "byArtist": {
@@ -315,7 +334,7 @@
 
         <div class="project-copy">
 
-          <h2>EMM</h2>
+          <h2>Électronique mélancolique musique</h2>
 
           <p class="project-type">
             Album
@@ -356,7 +375,7 @@
 
           <img
             src="assets/emm.jpg"
-            alt="Electronique mélancolique musique (EMM) de Thomas Bizien — pochette de l’album"
+            alt="Électronique mélancolique musique (EMM) de Thomas Bizien — pochette de l’album"
           >
 
         </figure>
